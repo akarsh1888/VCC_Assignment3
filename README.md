@@ -1,1 +1,1 @@
-# VCC_Assignment3
+# Hybrid Cloud Bursting: Local VM to Google Cloud Platform 
