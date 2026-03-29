@@ -7,7 +7,7 @@ provider "google" {
 
 resource "google_compute_instance" "burst_instance" {
   name         = "cloud-burst-node"
-  machine_type = "e2-micro" # Small, free-tier eligible instance
+  machine_type = "e2-micro"
 
   boot_disk {
     initialize_params {
